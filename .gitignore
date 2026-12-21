@@ -1,0 +1,16 @@
+.env
+.env.*
+.upstox_token
+*.token
+!.env.example
+*.pkl
+*.db
+*.log
+*.tgz
+data/
+node_modules/
+.venv/
+__pycache__/
+.claude/
+.pytest_cache/
+backtest/results/*.json
